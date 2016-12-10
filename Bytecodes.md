@@ -1,1 +1,1 @@
-For information on supported bytecodes, please see https://github.com/ev3dev/lms-hacker-tools/blob/master/EV3/bytecodes.yml
+For information on supported bytecodes, please see https://github.com/ev3dev/lmsasm/blob/master/bytecodes/data/ev3.yml
